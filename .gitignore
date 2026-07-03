@@ -1,0 +1,5 @@
+# Personal, machine-local Claude Code overrides — never share these
+.claude/settings.local.json
+
+# macOS
+.DS_Store
