@@ -1,0 +1,9 @@
+{
+  "spinnerVerbs": {
+    "mode": "replace",
+    "verbs": [
+      "Aliasing ls to rm -rf /*",
+      "Losing the game"
+    ]
+  }
+}
